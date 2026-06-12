@@ -1,0 +1,19 @@
+{
+  // Use clangd only — avoid duplicate/false diagnostics from ms-vscode.cpptools
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.autocomplete": "disabled",
+  "C_Cpp.formatting": "disabled",
+
+  "clangd.enable": true,
+  "clangd.checkUpdates": false,
+  "clangd.arguments": [
+    "--background-index",
+    "--compile-commands-dir=${workspaceFolder}/.pio/build/esp32c3",
+    "--query-driver=**/.platformio/packages/toolchain-riscv32-esp/**"
+  ],
+
+  "files.associations": {
+    "*.h": "c"
+  }
+}

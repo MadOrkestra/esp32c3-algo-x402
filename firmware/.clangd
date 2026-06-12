@@ -1,0 +1,6 @@
+CompileFlags:
+  CompilationDatabase: .pio/build/esp32c3
+
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None

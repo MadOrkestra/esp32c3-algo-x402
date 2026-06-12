@@ -1,0 +1,5 @@
+dependencies:
+  esp-idf-lib/si7021: "^1.0.8"
+  espressif/mdns: "^1.4.0"
+  idf:
+    version: ">=5.0"

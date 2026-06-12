@@ -1,0 +1,12 @@
+firmware/src/config.h
+firmware/.pio/
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.*
+firmware/sdkconfig.old
+firmware/dependencies.lock
+firmware/managed_components/
+client/node_modules/
+client/.env
+client/pnpm-lock.yaml
+.DS_Store
